@@ -17,8 +17,10 @@ void Task2() {
 	*/
 
 	for (auto& p : array) {
+
+		//‰Â“Ç«‚Ì’á‚¢if
 		ans = ans > p ? ans : p;
 	}
 
-	std::cout << "Å‘å’l‚Í " << ans << "‚Å‚·" << std::endl;
+	std::cout << "Å‘å’l‚Í " << ans << " ‚Å‚·" << std::endl;
 };

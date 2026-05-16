@@ -8,6 +8,7 @@ void Task1() {
 
 	int args_[] = { 15,32,11,48 };
 
+	//ˆÓ–¡‚Ì‚È‚¢ƒ‰ƒ€ƒ_
 	auto func = [](int& p) {
 		std::cout << "”N—î‚Í " << p << " ‚Å‚·" << std::endl;
 		};

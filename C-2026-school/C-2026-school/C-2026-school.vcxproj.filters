@@ -26,7 +26,7 @@
     <ClInclude Include="Task2.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="task3.h">
+    <ClInclude Include="Task3.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="Task4.h">

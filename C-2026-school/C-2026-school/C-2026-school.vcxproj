@@ -130,7 +130,7 @@
   <ItemGroup>
     <ClInclude Include="Task1.h" />
     <ClInclude Include="Task2.h" />
-    <ClInclude Include="task3.h" />
+    <ClInclude Include="Task3.h" />
     <ClInclude Include="Task4.h" />
     <ClInclude Include="Task5.h" />
   </ItemGroup>

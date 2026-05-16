@@ -1,11 +1,13 @@
 #pragma once
 #include<iostream>
 
+//enum‚Åchar‚ğ•\Œ»‚µ‚½‚©‚Á‚½‚ª“o˜^‚µ‚Ä‚ ‚é‚à‚Ì‚¾‚¯g‚¦‚é‚Ì‚Å§ŒÀ‚Æ‚¢‚¤ˆÓ–¡‚Å‚ÍƒMƒŠ‚È‚µ
 enum class Hello_c {
 	H = 'H',
 	e = 'e',
 	l = 'l',
 	o = 'o',
+	null = '\0'
 };
 
 struct Hello {
@@ -34,7 +36,7 @@ void Task4() {
 	str[3] = Hello(Hello_c::l).get_c();
 	str[4] = Hello(Hello_c::o).get_c();
 
-	str[9] = NULL;
+	str[9] = Hello(Hello_c::null).get_c();
 
 	std::cout << str << std::endl;
 };
